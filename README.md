@@ -1,6 +1,6 @@
 # MomFm – Der Mama-Podcast Website
 
-This is the repository for the website of **MomFm** – the podcast by Kristina & Marlen. Ehrlich, herzlich und direkt aus dem Mama-Alltag.
+This is the repository for the **MomFm** coming-soon landing page — an honest mom podcast, launching soon at MomFm.de.
 
 ## Technologies Used
 - **HTML5 & CSS3**: Structured, semantic markup and custom styles using modern styling features (such as CSS variables, OKLCH colors, responsive typography, and scroll-driven animation utilities).
